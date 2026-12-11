@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25100280.svg)](https://doi.org/10.5281/zenodo.25100280)
 
-This repository contains the Python and C implementation and computational data accompanying the paper:
+This repository contains the Python and C implementations and computational data accompanying the paper:
 
 **Mark Kim, "Counting abundant numbers up to $$10^{16}$$" (December 11, 2026).**
 
